@@ -1,0 +1,2 @@
+# notr
+just take notes.
